@@ -8,3 +8,5 @@ class BallThread extends Thread线程的实现方法
 https://www.cnblogs.com/kevinfuture/p/4281623.html
 创建空白容器  Container pane=getContentPane(); 
 https://blog.csdn.net/xuefeideren/article/details/41174677
+如何实现画面可视化
+https://blog.csdn.net/qq_34228570/article/details/72774088
