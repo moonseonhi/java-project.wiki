@@ -10,3 +10,5 @@ https://www.cnblogs.com/kevinfuture/p/4281623.html
 https://blog.csdn.net/xuefeideren/article/details/41174677
 如何实现画面可视化
 https://blog.csdn.net/qq_34228570/article/details/72774088
+改变组件位置setLocation(int x, int y)：
+https://blog.csdn.net/u011235543/article/details/51892500/
